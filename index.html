@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>abdohome</title>
+<meta name="description" content="أصناف التموين والأدوات المنزلية: زجاج، مكاش، سدر ستيل وغيرها.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0d3a42; --ink2:#14515b; --glass:#cfe9e6; --steel:#eef2f3; --line:#d6dfe1;
+  --gold:#e3a72f; --text:#16282c; --muted:#5b6f73; --bg:#fbfcfc; --card:#ffffff;
+  --r:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1d21; --card:#112a30; --steel:#0f262b; --line:#21424a; --text:#e8f1f2; --muted:#9bb2b6; --glass:#173a41; }
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:"IBM Plex Sans Arabic",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.8;font-size:16px}
+h1,h2,h3,.brand b{font-family:"Reem Kufi","IBM Plex Sans Arabic",Tahoma,sans-serif;line-height:1.3}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{height:44px;width:auto}
+.mark{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--ink),var(--ink2));display:grid;place-items:center;color:var(--gold);font-family:"Reem Kufi";font-weight:700;font-size:24px}
+.brand b{font-size:21px;color:var(--ink)}
+@media (prefers-color-scheme: dark){.brand b{color:var(--text)}}
+nav ul{list-style:none;display:flex;gap:6px;align-items:center}
+nav a,nav .dd>button{padding:8px 14px;border-radius:10px;font-weight:500;font-size:15px}
+nav a:hover,nav .dd>button:hover{background:var(--steel)}
+.dd{position:relative}
+.dd-menu{position:absolute;inset-inline-start:0;top:100%;min-width:230px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px;box-shadow:0 18px 40px -18px rgba(13,58,66,.45);display:none}
+.dd:hover .dd-menu,.dd.open .dd-menu{display:block}
+.dd-menu a{display:block;padding:8px 12px;border-radius:8px;font-size:14.5px}
+.dd-menu strong{display:block;padding:6px 12px 2px;font-size:12.5px;color:var(--muted);font-weight:500}
+.cta{background:var(--gold);color:#2a1e00;padding:10px 20px;border-radius:12px;font-weight:600}
+.cta:hover{filter:brightness(1.06)}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid var(--line)}
+@media(max-width:860px){
+  .burger{display:block}
+  nav{position:absolute;top:72px;inset-inline:0;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 20px 18px;display:none}
+  nav.show{display:block}
+  nav ul{flex-direction:column;align-items:stretch}
+  .dd-menu{position:static;display:block;border:0;box-shadow:none;padding:0 12px}
+  nav .dd>button{display:none}
+  .head-cta{display:none}
+}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--ink) 0%,var(--ink2) 62%,#1d6a73 100%);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:
+  linear-gradient(115deg,transparent 0 38%,rgba(255,255,255,.07) 38% 40%,transparent 40% 52%,rgba(255,255,255,.05) 52% 53%,transparent 53%);}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:84px}
+.hero h1{font-size:clamp(34px,5.4vw,60px);font-weight:700;margin-bottom:18px}
+.hero p{font-size:18px;max-width:520px;color:#cfe3e5;margin-bottom:28px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.ghost{border:1.5px solid rgba(255,255,255,.4);padding:10px 20px;border-radius:12px;font-weight:500}
+.ghost:hover{background:rgba(255,255,255,.1)}
+.entry{display:grid;gap:14px}
+.entry button{display:flex;align-items:center;gap:16px;text-align:start;padding:20px 22px;border-radius:var(--r);background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);transition:transform .2s,background .2s}
+.entry button:hover{background:rgba(255,255,255,.16);transform:translateX(-6px)}
+.entry .ic{flex:none;width:56px;height:56px;border-radius:14px;background:var(--glass);color:var(--ink);display:grid;place-items:center}
+.entry b{display:block;font-family:"Reem Kufi";font-size:22px}
+.entry span{font-size:14px;color:#cfe3e5}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:48px;padding-bottom:56px}}
+
+/* catalog */
+section{padding:80px 0}
+.head{margin-bottom:28px;max-width:640px}
+.head h2{font-size:clamp(28px,4vw,40px);color:var(--ink);margin-bottom:6px}
+@media (prefers-color-scheme: dark){.head h2{color:var(--text)}}
+.head p{color:var(--muted)}
+.tools{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;align-items:center;margin-bottom:16px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{padding:10px 20px;border-radius:999px;border:1.5px solid var(--line);font-weight:500;transition:.15s}
+.tab:hover{border-color:var(--ink2)}
+.tab[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.sub{display:flex;gap:8px;flex-wrap:wrap;padding:14px;background:var(--steel);border-radius:var(--r);margin-bottom:26px}
+.sub .tab{border-radius:10px;padding:7px 16px;font-size:15px;background:var(--card)}
+.sub .tab[aria-selected=true]{background:var(--gold);border-color:var(--gold);color:#2a1e00}
+.search{position:relative}
+.search input{font:inherit;padding:10px 40px 10px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);width:240px;max-width:100%}
+.search svg{position:absolute;inset-inline-start:auto;right:12px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.ph{aspect-ratio:4/3;background:linear-gradient(135deg,var(--glass),var(--steel));display:grid;place-items:center;position:relative}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph i{font-style:normal;font-family:"Reem Kufi";font-size:64px;color:var(--ink2);opacity:.35}
+.pb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb small{color:var(--muted);font-size:13px}
+.pb h3{font-size:18px;font-weight:700}
+.pb p{font-size:14px;color:var(--muted);flex:1}
+.pb a{margin-top:10px;padding:8px 12px;border-radius:10px;background:var(--steel);text-align:center;font-weight:600;font-size:14px}
+.pb a:hover{background:var(--ink);color:#fff}
+.empty{padding:40px;text-align:center;color:var(--muted);border:1.5px dashed var(--line);border-radius:var(--r)}
+
+/* about + contact */
+.about{background:var(--steel)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@media(max-width:860px){.two{grid-template-columns:1fr;gap:28px}}
+.vals{display:grid;gap:14px;margin-top:20px}
+.vals div{padding:16px 18px;border-radius:14px;background:var(--card);border-inline-start:4px solid var(--gold)}
+.vals b{display:block;font-family:"Reem Kufi";font-size:18px}
+.vals span{color:var(--muted);font-size:15px}
+.info{display:grid;gap:12px;margin-bottom:20px}
+.info a,.info div{display:flex;gap:12px;align-items:center;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.info a:hover{border-color:var(--ink2)}
+.info svg{flex:none;color:var(--ink2)}
+form{display:grid;gap:12px}
+input,textarea{font:inherit;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);width:100%}
+textarea{min-height:110px;resize:vertical}
+form button{background:var(--ink);color:#fff;padding:12px;border-radius:12px;font-weight:600}
+form button:hover{background:var(--ink2)}
+footer{background:var(--ink);color:#b9d3d6;padding:28px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.wa{position:fixed;bottom:20px;inset-inline-start:20px;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);z-index:40}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="الرئيسية">
+      <span id="logo"></span><b id="brandName"></b>
+    </a>
+    <nav id="nav" aria-label="القائمة الرئيسية">
+      <ul id="navList"></ul>
+    </nav>
+    <a class="cta head-cta" id="headCta" href="#contact">تواصل معنا</a>
+    <button class="burger" id="burger" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1 id="heroTitle"></h1>
+        <p id="heroText"></p>
+        <div class="row">
+          <a class="cta" href="#catalog">تصفح الأصناف</a>
+          <a class="ghost" href="#contact">اطلب عرض سعر</a>
+        </div>
+      </div>
+      <div class="entry" id="entry"></div>
+    </div>
+  </div>
+
+  <section id="catalog">
+    <div class="wrap">
+      <div class="head"><h2>الأصناف</h2><p>اختر القائمة ثم الفئة، وتواصل معنا لأي صنف يعجبك.</p></div>
+      <div class="tools">
+        <div class="tabs" role="tablist" id="menuTabs"></div>
+        <label class="search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="ابحث عن صنف" aria-label="بحث">
+        </label>
+      </div>
+      <div class="sub" id="catTabs" role="tablist"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap two">
+      <div>
+        <div class="head"><h2>من نحن</h2></div>
+        <p id="aboutText"></p>
+        <div class="vals" id="vals"></div>
+      </div>
+      <div id="contact">
+        <div class="head"><h2>تواصل معنا</h2><p>راسلنا وسنرد عليك في أقرب وقت.</p></div>
+        <div class="info" id="info"></div>
+        <form id="form">
+          <input name="name" placeholder="الاسم" required>
+          <input name="phone" placeholder="رقم الهاتف" inputmode="tel" required>
+          <textarea name="msg" placeholder="اكتب طلبك أو استفسارك" required></textarea>
+          <button type="submit">أرسل عبر واتساب</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span id="foot"></span><span>جميع الحقوق محفوظة</span></div></footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-label="واتساب">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.800 14.200c-.2.700-1.400 1.300-1.900 1.400-.5.100-1.100.1-1.800-.1-.4-.1-1-.3-1.700-.6-3-1.300-4.900-4.300-5-4.500-.2-.2-1.200-1.600-1.200-3s.7-2.100 1-2.400c.3-.3.600-.3.800-.3h.6c.2 0 .4 0 .6.500l.8 2c.1.200.1.400 0 .5l-.4.600-.4.400c-.1.200-.3.300-.1.600.2.300.8 1.300 1.700 2.100 1.100 1 2.100 1.300 2.400 1.500.3.100.5.100.6-.1l.9-1.100c.2-.3.400-.2.600-.1l1.900.9c.3.100.5.200.5.300.1.200.1.800-.1 1.500Z"/></svg>
+</a>
+
+<script>
+/* ============ عدّل هنا فقط: بيانات الموقع ============ */
+const SITE = {
+  name: "اسم الشركة",                 // اسم شركتك
+  logo: "",                            // مثال: "logo.png" (ارفعه بجانب index.html). اتركه فارغاً لعرض حرف الشعار
+  tagline: "كل ما يحتاجه مطبخك ومنزلك في مكان واحد",
+  intro: "نوفّر أصنافاً مختارة للتموين والأدوات المنزلية بجودة ثابتة وأسعار مناسبة للأفراد والمطاعم والمحلات.",
+  phone: "972592749591",               // بالصيغة الدولية بدون + أو أصفار
+  email: "abdocompany50@gmail.com",
+  address: "nablus",
+  hours: "السبت – الخميس: 8 صباحاً – 6 مساءً",
+  about: "نحن شركة متخصصة في توريد أصناف التموين والأدوات المنزلية. نختار منتجاتنا بعناية ونحرص على توفيرها بكميات تناسب البيع بالجملة والمفرّق.",
+  values: [
+    ["جودة مضمونة","نفحص كل صنف قبل عرضه."],
+    ["أسعار واضحة","عروض أسعار سريعة للأفراد والشركات."],
+    ["توصيل منظّم","ننسّق معك موعد الاستلام أو التوصيل."]
+  ]
+};
+
+/* القوائم: أضف قائمة جديدة بنسخ كتلة { id, title, desc, cats:[...] }
+   وداخل كل قائمة فئات، وداخل كل فئة أصناف: { n: الاسم, d: الوصف, img: "صورة اختيارية" } */
+const CATALOG = [
+  { id:"supply", title:"قائمة التموين", desc:"أدوات ولوازم المطاعم والضيافة",
+    cats:[
+      { title:"الزجاج", items:[
+        {n:"كاسات شاي زجاج", d:"طقم 6 قطع، زجاج شفاف مقاوم.", img:""},
+        {n:"أطباق تقديم زجاج", d:"أحجام متعددة للضيافة.", img:""},
+        {n:"أباريق ماء زجاج", d:"سعة 1.5 لتر مع غطاء.", img:""} ]},
+      { title:"المكاش", items:[
+        {n:"صنف مكاش 1", d:"اكتب وصف الصنف هنا.", img:""},
+        {n:"صنف مكاش 2", d:"اكتب وصف الصنف هنا.", img:""} ]},
+      { title:"سدر ستيل", items:[
+        {n:"صواني ستيل", d:"ستانلس ستيل لا يصدأ.", img:""},
+        {n:"قدور ستيل", d:"قاعدة سميكة لتوزيع الحرارة.", img:""},
+        {n:"أطقم ملاعق", d:"ستيل مصقول، 24 قطعة.", img:""} ]}
+    ]},
+  { id:"home", title:"القائمة المنزلية", desc:"كل ما تحتاجه الأسرة في البيت",
+    cats:[
+      { title:"المطبخ", items:[
+        {n:"طقم أواني", d:"أواني متعددة الأحجام.", img:""},
+        {n:"علب حفظ", d:"علب محكمة الإغلاق.", img:""} ]},
+      { title:"التنظيف", items:[
+        {n:"أدوات تنظيف", d:"مجموعة متكاملة للبيت.", img:""} ]},
+      { title:"الأدوات الكهربائية", items:[
+        {n:"صنف كهربائي 1", d:"اكتب وصف الصنف هنا.", img:""} ]}
+    ]}
+];
+/* ====================================================== */
+
+const $=s=>document.querySelector(s);
+const wa=(t)=>`https://wa.me/${SITE.phone}?text=${encodeURIComponent(t)}`;
+const ICON={supply:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h10l-1 8a4 4 0 0 1-8 0L7 3Z"/><path d="M12 15v6M8 21h8"/></svg>',
+  home:'<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>'};
+let mi=0, ci=0;
+
+document.title = SITE.name + " | التموين والمنزلي";
+$("#brandName").textContent = SITE.name;
+$("#logo").innerHTML = SITE.logo ? `<img src="${SITE.logo}" alt="شعار ${SITE.name}">` : `<span class="mark">${[...SITE.name][0]}</span>`;
+$("#heroTitle").textContent = SITE.tagline;
+$("#heroText").textContent = SITE.intro;
+$("#aboutText").textContent = SITE.about;
+$("#vals").innerHTML = SITE.values.map(v=>`<div><b>${v[0]}</b><span>${v[1]}</span></div>`).join("");
+$("#wa").href = wa("مرحباً، أريد الاستفسار عن أصنافكم");
+$("#foot").textContent = "© " + new Date().getFullYear() + " " + SITE.name;
+$("#info").innerHTML =
+  `<a href="tel:+${SITE.phone}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><span dir="ltr">+${SITE.phone}</span></a>
+   <a href="mailto:${SITE.email}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>${SITE.email}</span></a>
+   <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.500"/></svg><span>${SITE.address}</span></div>
+   <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>${SITE.hours}</span></div>`;
+
+/* التنقل والقوائم المنسدلة */
+$("#navList").innerHTML =
+  CATALOG.map((m,i)=>`<li class="dd"><button type="button" aria-haspopup="true">${m.title} ▾</button>
+    <div class="dd-menu"><strong>${m.title}</strong>${m.cats.map((c,j)=>`<a href="#catalog" data-m="${i}" data-c="${j}">${c.title}</a>`).join("")}</div></li>`).join("")
+  + `<li><a href="#about">من نحن</a></li><li><a href="#contact">تواصل معنا</a></li>`;
+
+$("#entry").innerHTML = CATALOG.map((m,i)=>`<button type="button" data-m="${i}" data-c="0">
+  <span class="ic">${ICON[m.id]||ICON.supply}</span><span><b>${m.title}</b><span>${m.desc||""}</span></span></button>`).join("");
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-m]");
+  if(t){ mi=+t.dataset.m; ci=+t.dataset.c; $("#q").value=""; render(); $("#nav").classList.remove("show");
+    if(t.tagName==="BUTTON") $("#catalog").scrollIntoView({behavior:"smooth"}); }
+  const d=e.target.closest(".dd>button");
+  if(d) d.parentElement.classList.toggle("open"); else if(!e.target.closest(".dd")) document.querySelectorAll(".dd.open").forEach(x=>x.classList.remove("open"));
+});
+$("#burger").onclick=()=>{const s=$("#nav").classList.toggle("show");$("#burger").setAttribute("aria-expanded",s)};
+$("#nav").addEventListener("click",e=>{if(e.target.closest("a"))$("#nav").classList.remove("show")});
+$("#q").addEventListener("input",render);
+
+function card(it,cat){
+  const img = it.img ? `<img src="${it.img}" alt="${it.n}" loading="lazy">` : `<i>${[...it.n][0]}</i>`;
+  return `<article class="p"><div class="ph">${img}</div><div class="pb"><small>${cat}</small><h3>${it.n}</h3><p>${it.d||""}</p>
+    <a href="${wa("مرحباً، أريد السؤال عن: "+it.n)}" target="_blank" rel="noopener">اسأل عن السعر</a></div></article>`;
+}
+function render(){
+  const m=CATALOG[mi], q=$("#q").value.trim();
+  $("#menuTabs").innerHTML=CATALOG.map((x,i)=>`<button class="tab" role="tab" aria-selected="${i===mi}" data-m="${i}" data-c="0">${x.title}</button>`).join("");
+  let items;
+  if(q){
+    $("#catTabs").style.display="none";
+    items=CATALOG.flatMap(x=>x.cats.flatMap(c=>c.items.map(it=>({it,c:c.title})))).filter(o=>(o.it.n+" "+(o.it.d||"")).includes(q));
+  } else {
+    $("#catTabs").style.display="flex";
+    $("#catTabs").innerHTML=m.cats.map((c,j)=>`<button class="tab" role="tab" aria-selected="${j===ci}" data-m="${mi}" data-c="${j}">${c.title}</button>`).join("");
+    items=m.cats[ci].items.map(it=>({it,c:m.cats[ci].title}));
+  }
+  $("#grid").innerHTML = items.length ? items.map(o=>card(o.it,o.c)).join("") : `<div class="empty" style="grid-column:1/-1">لا توجد أصناف مطابقة. جرّب كلمة أخرى أو تواصل معنا.</div>`;
+}
+$("#form").addEventListener("submit",e=>{
+  e.preventDefault(); const f=new FormData(e.target);
+  window.open(wa(`الاسم: ${f.get("name")}\nالهاتف: ${f.get("phone")}\n${f.get("msg")}`),"_blank");
+});
+render();
+</script>
+</body>
+</html>
